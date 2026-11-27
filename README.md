@@ -8,7 +8,7 @@
 - Figma (화면 설계)
 
 ## 사이트 보기
-https://jang-jinhyoung.github.io/fruit-sale/
+https://jang-jinhyoung.github.io/fruit_sale/
 
 ## 화면
 ![메인 화면](images/main.png)
